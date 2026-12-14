@@ -61,7 +61,7 @@ My work focuses on transforming raw data into meaningful insights and supporting
 
 | Project Link | Project Description | Dashboard |
 |---|---|---|
-| 📈 [Bike_Shop](https://github.com/DiaaMaher/adventure_works_bike_shop.git) | End-to-end Power BI dashboard tracking global KPIs, regional sales, what-if pricing, and top customer segments from raw CSV data. | ![Dashboard Walkthrough](https://github.com/DiaaMaher/adventure_works_bike_shop/blob/bf0ac799b4da89aa72ca4a0c2af13384404ccbad/photos/Adventure_Works.gif) |
+| [📈Bike_Shop](https://github.com/DiaaMaher/adventure_works_bike_shop.git) | End-to-end Power BI dashboard tracking global KPIs, regional sales, what-if pricing, and top customer segments from raw CSV data. | ![Dashboard Walkthrough](https://github.com/DiaaMaher/adventure_works_bike_shop/blob/bf0ac799b4da89aa72ca4a0c2af13384404ccbad/photos/Adventure_Works.gif) |
 | 💼 Project Name | Project description will be added here. | Dashboard Link |
 
 ---
