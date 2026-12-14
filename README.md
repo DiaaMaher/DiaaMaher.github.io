@@ -1,5 +1,5 @@
 
-# 📊 Diaa's Data Portfolio
+# 📊 Diaa's Portfolio
 
 Welcome to my data portfolio! Here, I showcase my projects in Data Analytics, Business Intelligence, and Data Engineering.
 
