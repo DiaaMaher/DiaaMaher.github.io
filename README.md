@@ -1,46 +1,88 @@
-# Data Analyst
 
-**Location:** Cairo, Egypt  
-**Email:** diaamaher10@gmail.com  
-**Phone:** 01030805332
+# 📊 Diaa's Data Portfolio
 
----
+Welcome to my data portfolio! Here, I showcase my projects in Data Analytics, Business Intelligence, and Data Engineering.
 
-## About Me
-I am a passionate data enthusiast with a strong academic background in data analysis and technical skills in data manipulation, visualization, and coding. I thrive on leveraging data to drive insights and informed decision-making.
+My work focuses on transforming raw data into meaningful insights and supporting business decisions through data analysis and visualization.
 
----
+## 📚 Table of Contents
 
-## Education
-**B.Sc. in Computers and Artificial Intelligence**  
-*October 2020 - August 2024*  
-*Cairo University*
+- [Data Analytics](#-data-analytics)
+- [Data Engineering](#-data-engineering)
+- [SQL](#-sql)
+- [Python](#-python)
+- [Power BI](#-power-bi)
+- [Excel](#-excel)
+- [Power Automate](#-power-automate)
 
----
-
-## Experience
-- **Bank DBMS Development:** Designed and implemented a database management system for a banking application.
-- **Data Visualization:** Created visualizations using Excel, Power BI, Tableau, and Python to derive insights from data.
-- **Python Programming:** Expertise in Django back-end development, Machine Learning, Simulation, UI design, Optimization, and data manipulation.
-- **Oil Waste Management Case Study:** Conducted an in-depth analysis to optimize oil waste management processes.
 
 ---
 
-## Certifications
-- **[Google Data Analytics Professional Certificate](https://coursera.org/verify/professional-cert/7APHBBT47GHE)**
-- **Udemy Complete Data Analyst Bootcamp**
-- **Udemy Power BI Course**
-- **Advanced Excel Course**
+# 📈 Data Analytics
 
-## Projects:
-- **Project 1
-- **Project 2
-- **Project 3
+| Project Link | Completion Date | Tools | Project Description |
+|---|---|---|---|
+| 🚀 Project Name | TBD | TBD | Project description will be added here. |
+| 📊 Project Name | TBD | TBD | Project description will be added here. |
 
 ---
 
-## Skills
-- **Languages:** Arabic (native), English (proficient)
-- **Technical Expertise:** Data Analysis, Statistical Analysis, Data Visualization, Data Manipulation
-- **Programming:** Python, R, SQL
-- **Problem-Solving:** Strong analytical and critical thinking skills
+# ☁️ Data Engineering
+
+| Project Link | Completion Date | Tools | Project Description |
+|---|---|---|---|
+| 🔄 Project Name | TBD | Python, SQL, TBD | Project description will be added here. |
+| 🏗️ Project Name | TBD | TBD | Project description will be added here. |
+
+---
+
+# 🗄️ SQL
+
+| Project Link | Area of Analysis | Project Description |
+|---|---|---|
+| 💡 Project Name | Data Analysis | Project description will be added here. |
+| 📊 Project Name | Data Cleaning | Project description will be added here. |
+
+---
+
+# 🐍 Python
+
+| Project Link | Area | Libraries | Project Description |
+|---|---|---|---|
+| 🐍 Project Name | EDA | Pandas, NumPy | Project description will be added here. |
+| ⚙️ Project Name | Automation | TBD | Project description will be added here. |
+
+---
+
+# 📊 Power BI
+
+| Project Link | Dashboard | Project Description |
+|---|---|---|
+| 📈 Project Name | Dashboard Link | Project description will be added here. |
+| 💼 Project Name | Dashboard Link | Project description will be added here. |
+
+---
+
+# 📗 Excel
+
+| Project Link | Skills | Project Description |
+|---|---|---|
+| 📊 Project Name | Pivot Tables, Power Query | Project description will be added here. |
+| 📈 Project Name | Formulas, Dashboards | Project description will be added here. |
+
+---
+
+# ⚡ Power Automate
+
+| Project Link | Automation Type | Project Description |
+|---|---|---|
+| ⚙️ Project Name | Workflow Automation | Project description will be added here. |
+
+---
+
+
+# 📬 Contact
+
+- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
+- GitHub: [Your GitHub Profile](YOUR_GITHUB_URL)
+- Email: YOUR_EMAIL
