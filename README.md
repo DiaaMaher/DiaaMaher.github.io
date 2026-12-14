@@ -1,4 +1,3 @@
-
 # 📊 Diaa's Portfolio
 
 Welcome to my data portfolio! Here, I showcase my projects in Data Analytics, Business Intelligence, and Data Engineering.
@@ -7,29 +6,26 @@ My work focuses on transforming raw data into meaningful insights and supporting
 
 ## 📚 Table of Contents
 
-- [Data Analytics](#-data-analytics)
-- [Data Engineering](#--data-engineering)
-- [SQL](#--sql)
-- [Python](#-python)
-- [Power BI](#-power-bi)
-- [Excel](#-excel)
-
-
+- [Data Analytics](#data-analytics)
+- [Data Engineering](#data-engineering)
+- [SQL](#sql)
+- [Python](#python)
+- [Power BI](#power-bi)
+- [Excel](#excel)
 
 ---
 
+<a id="data-analytics"></a>
 # 📈 Data Analytics
 
 | Project Link | Completion Date | Tools | Project Description |
 |---|---|---|---|
-
-| Project Link | Completion Date | Tools | Project Description |
-|---|---|---|---|
 | 📊 Project Name | TBD | TBD | Project description will be added here. |
 | 📊 Project Name | TBD | TBD | Project description will be added here. |
 
 ---
 
+<a id="data-engineering"></a>
 # ☁️ Data Engineering
 
 | Project Link | Completion Date | Tools | Project Description |
@@ -39,6 +35,7 @@ My work focuses on transforming raw data into meaningful insights and supporting
 
 ---
 
+<a id="sql"></a>
 # 🗄️ SQL
 
 | Project Link | Area of Analysis | Project Description |
@@ -48,6 +45,7 @@ My work focuses on transforming raw data into meaningful insights and supporting
 
 ---
 
+<a id="python"></a>
 # 🐍 Python
 
 | Project Link | Area | Libraries | Project Description |
@@ -57,15 +55,17 @@ My work focuses on transforming raw data into meaningful insights and supporting
 
 ---
 
+<a id="power-bi"></a>
 # 📊 Power BI
 
 | Project Link | Project Description | Dashboard |
 |---|---|---|
-| 📈 [Bike_Shop](https://github.com/DiaaMaher/adventure_works_bike_shop.git) | End-to-end Power BI dashboard tracking global KPIs, regional sales, what-if pricing, and top customer segments from raw CSV data. | ![Dashboard Walkthrough](https://github.com/DiaaMaher/adventure_works_bike_shop/blob/bf0ac799b4da89aa72ca4a0c2af13384404ccbad/photos/Adventure_Works.gif) |
+| 📈 [Bike_Shop](https://github.com/DiaaMaher/adventure_works_bike_shop.git) | End-to-end Power BI dashboard tracking global KPIs, regional sales, what-if pricing, and top customer segments from raw CSV data. | ![Dashboard Walkthrough](https://github.com/DiaaMaher/adventure_works_bike_shop/blob/bf0ac799b4da89aa72ca4a0c2af13384404ccbad/photos/Adventure_Works.gif?raw=true) |
 | 💼 Project Name | Project description will be added here. | Dashboard Link |
 
 ---
 
+<a id="excel"></a>
 # 📗 Excel
 
 | Project Link | Skills | Project Description |
@@ -74,8 +74,6 @@ My work focuses on transforming raw data into meaningful insights and supporting
 | 📈 Project Name | Formulas, Dashboards | Project description will be added here. |
 
 ---
-
-
 
 # 📬 Contact
 
