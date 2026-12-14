@@ -77,6 +77,6 @@ My work focuses on transforming raw data into meaningful insights and supporting
 
 # 📬 Contact
 
-- LinkedIn: [LinkedIn Profile](www.linkedin.com/in/diaa-maher-1a0430235)
-- GitHub: [GitHub Profile](https://github.com/DiaaMaher)
+- LinkedIn: www.linkedin.com/in/diaa-maher-1a0430235
+- GitHub: https://github.com/DiaaMaher
 - Email: diaamaher10@gmail.com
