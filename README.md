@@ -13,7 +13,7 @@ My work focuses on transforming raw data into meaningful insights and supporting
 - [Python](#-python)
 - [Power BI](#-power-bi)
 - [Excel](#-excel)
-- [Power Automate](#-power-automate)
+
 
 
 ---
