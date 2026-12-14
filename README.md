@@ -8,8 +8,8 @@ My work focuses on transforming raw data into meaningful insights and supporting
 ## 📚 Table of Contents
 
 - [Data Analytics](#-data-analytics)
-- [Data Engineering](#-data-engineering)
-- [SQL](#-sql)
+- [Data Engineering](#data-engineering)
+- [SQL](#sql)
 - [Python](#-python)
 - [Power BI](#-power-bi)
 - [Excel](#-excel)
