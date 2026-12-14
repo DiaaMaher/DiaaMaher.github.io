@@ -22,7 +22,10 @@ My work focuses on transforming raw data into meaningful insights and supporting
 
 | Project Link | Completion Date | Tools | Project Description |
 |---|---|---|---|
-| [🚀SQL Data Warehouse](https://github.com/DiaaMaher/sql_data_warehouse_project.git) | TBD | TBD | Project description will be added here. |
+| [🚀SQL Data Warehouse](https://github.com/DiaaMaher/sql_data_warehouse_project.git) | June 2026 | SQL Server Express,SSMS,DrawIO,Notion | Data Architecture: Designing a Modern Data Warehouse Using Medallion Architecture Bronze, Silver, and Gold layers.
+ETL Pipelines: Extracting, transforming, and loading data from source systems into the warehouse.
+Data Modeling: Developing fact and dimension tables optimized for analytical queries.
+Analytics & Reporting: Creating SQL-based reports and dashboards for actionable insights. |
 | 📊 Project Name | TBD | TBD | Project description will be added here. |
 
 ---
