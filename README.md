@@ -31,7 +31,7 @@ My work focuses on transforming raw data into meaningful insights and supporting
 | Project Link | Completion Date | Tools | Project Description |
 |---|---|---|---|
 | 🚀 [SQL Data Warehouse](https://github.com/DiaaMaher/sql_data_warehouse_project) | June 2026 | SQL Server Express, SSMS, Draw.io, Notion | **Data Architecture:** Designed a modern data warehouse using Medallion Architecture (Bronze, Silver, and Gold layers).<br>**ETL Pipelines:** Built processes to extract, transform, and load data from multiple source systems.<br>**Data Modeling:** Developed fact and dimension tables optimized for analytical queries.<br>**Analytics & Reporting:** Created SQL-based reports to generate actionable business insights. |
-| 🏗️ Project Name | TBD | TBD | Project description will be added here. |
+| 🏗️ - | - | - | - |
 
 ---
 
@@ -41,7 +41,7 @@ My work focuses on transforming raw data into meaningful insights and supporting
 | Project Link | Area of Analysis | Project Description |
 |---|---|---|
 | 🚀 [SQL Data Warehouse](https://github.com/DiaaMaher/sql_data_warehouse_project) | Designing a Modern Data Warehouse Using Medallion Architecture | **Data Architecture:** Designed a modern data warehouse using Medallion Architecture (Bronze, Silver, and Gold layers).<br>**ETL Pipelines:** Built processes to extract, transform, and load data from multiple source systems.<br>**Data Modeling:** Developed fact and dimension tables optimized for analytical queries.<br>**Analytics & Reporting:** Created SQL-based reports to generate actionable business insights. |
-| 📊 Project Name | Data Cleaning | Project description will be added here. |
+| 📊 - | - | - |
 
 ---
 
@@ -50,8 +50,8 @@ My work focuses on transforming raw data into meaningful insights and supporting
 
 | Project Link | Area | Libraries | Project Description |
 |---|---|---|---|
-| 🐍 Project Name | EDA | Pandas, NumPy | Project description will be added here. |
-| ⚙️ Project Name | Automation | TBD | Project description will be added here. |
+| 🐍 - | - | - | - |
+| ⚙️ - | - | - | - |
 
 ---
 
@@ -60,8 +60,8 @@ My work focuses on transforming raw data into meaningful insights and supporting
 
 | Project Link | Project Description | Dashboard |
 |---|---|---|
-| 📈 [Bike_Shop](https://github.com/DiaaMaher/adventure_works_bike_shop.git) | End-to-end Power BI dashboard tracking global KPIs, regional sales, what-if pricing, and top customer segments from raw CSV data. | ![Dashboard Walkthrough](https://github.com/DiaaMaher/adventure_works_bike_shop/blob/bf0ac799b4da89aa72ca4a0c2af13384404ccbad/photos/Adventure_Works.gif?raw=true) |
-| 💼 Project Name | Project description will be added here. | Dashboard Link |
+| 📈[Bike_Shop](https://github.com/DiaaMaher/adventure_works_bike_shop.git) | End-to-end Power BI dashboard tracking global KPIs, regional sales, what-if pricing, and top customer segments from raw CSV data. | ![Dashboard Walkthrough](https://github.com/DiaaMaher/adventure_works_bike_shop/blob/bf0ac799b4da89aa72ca4a0c2af13384404ccbad/photos/Adventure_Works.gif?raw=true) |
+| 💼 - | - | - |
 
 ---
 
@@ -70,8 +70,8 @@ My work focuses on transforming raw data into meaningful insights and supporting
 
 | Project Link | Skills | Project Description |
 |---|---|---|
-| 📊 Project Name | Pivot Tables, Power Query | Project description will be added here. |
-| 📈 Project Name | Formulas, Dashboards | Project description will be added here. |
+| 📊 - | - | - |
+| 📈 - | - | - |
 
 ---
 
