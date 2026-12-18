@@ -20,7 +20,7 @@ My work focuses on transforming raw data into meaningful insights and supporting
 
 | Project Link | Completion Date | Tools | Project Description |
 |---|---|---|---|
-| 📊 [Uber](https://github.com/DiaaMaher/uber-supply-demand.git) | December 2026 | PostgreSQL, Python, Jupyter Notebook , VScode, pgAdmin4 | Fixing the Supply-Demand Gap for a Uber |
+| 📊 [Uber](https://github.com/DiaaMaher/uber-supply-demand.git) | December 2026 | PostgreSQL, Python, Jupyter Notebook , VScode, pgAdmin4 | Fixing the Supply-Demand Gap for Uber |
 | 📈 [Bike Shop](https://github.com/DiaaMaher/adventure_works_bike_shop.git) |  December 2024 | EXCEL , PowerBI |End-to-end Power BI dashboard tracking global KPIs, regional sales, what-if pricing, and top customer segments from raw CSV data. |
 
 ---
@@ -50,7 +50,7 @@ My work focuses on transforming raw data into meaningful insights and supporting
 
 | Project Link | Area | Libraries | Project Description |
 |---|---|---|---|
-| 🐍 - | - | - | - |
+| 🐍 [Uber](https://github.com/DiaaMaher/uber-supply-demand.git) | December 2026 | PostgreSQL, Python, Jupyter Notebook , VScode, pgAdmin4 | Fixing the Supply-Demand Gap for Uber |
 | ⚙️ - | - | - | - |
 
 ---
