@@ -50,7 +50,7 @@ My work focuses on transforming raw data into meaningful insights and supporting
 
 | Project Link | Area | Libraries | Project Description |
 |---|---|---|---|
-| 🐍 [Uber](https://github.com/DiaaMaher/uber-supply-demand.git) | Data Analysis | pandas,numpy,sqlalchemy,psycopg2-binary,python-dotenv,matplotlib,seaborn,dummy: DummyClassifier (baseline model), pipeline & compose: Pipeline, ColumnTransformer, preprocessing: OneHotEncoder, ensemble: RandomForestClassifier, metrics: accuracy_score, classification_report, roc_auc_score, ConfusionMatrixDisplay | Fixing the Supply-Demand Gap for Uber |
+| 🐍 [Uber](https://github.com/DiaaMaher/uber-supply-demand.git) | Data Analysis | pandas,numpy,sqlalchemy,psycopg2-binary,python-dotenv,Visualization:matplotlib,seaborn,dummy: DummyClassifier (baseline model), pipeline & compose: Pipeline, ColumnTransformer, preprocessing: OneHotEncoder, ensemble: RandomForestClassifier, metrics: accuracy_score, classification_report, roc_auc_score, ConfusionMatrixDisplay | Fixing the Supply-Demand Gap for Uber |
 | ⚙️ - | - | - | - |
 
 ---
