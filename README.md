@@ -70,13 +70,13 @@ My work focuses on transforming raw data into meaningful insights and supporting
 
 | Project Link | Skills | Project Description |
 |---|---|---|
-| 📊 - | - | - |
+| 📊 [Excel Data Analysis Projects](https://github.com/DiaaMaher/Data_Analysis_EXCEL_Course.git) | PivotTables,Calculated Field,Dashboards,Conditional Formatting,decision tree | A collection of hands-on Microsoft Excel projects completed as part of a Data Analysis course. |
 | 📈 - | - | - |
 
 ---
 
 # 📬 Contact
 
-- LinkedIn: www.linkedin.com/in/diaa-maher-1a0430235
-- GitHub: https://github.com/DiaaMaher
+- [LinkedIn](https://www.linkedin.com/in/diaa-maher-1a0430235)
+- [GitHub](https://github.com/DiaaMaher)
 - Email: diaamaher10@gmail.com
